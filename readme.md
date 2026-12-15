@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/casia-mais-drl.png" width="500" alt="CASIA · State Key Laboratory of Multimodal Artificial Intelligence Systems (SKL-MAIS) · DRL CASIA">
+</p>
+
 # DreamWaQLeggedWheel: Legged-Wheel Robot Reinforcement Learning Locomotion
 
 A **Go2W legged-wheel robot locomotion reinforcement learning project** based on NVIDIA Isaac Gym. For the Isaac Lab version of this project, see [LocoLeggedWheel](https://github.com/zhaozijie2022/LocoLeggedWheel).  

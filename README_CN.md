@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/casia-mais-drl.png" width="500" alt="中国科学院自动化研究所（CASIA） · 多模态人工智能系统全国重点实验室（SKL-MAIS） · DRL CASIA">
+</p>
+
  # DreamWaQLeggedWheel: 轮腿机器人强化学习运动控制
 
 基于 NVIDIA Isaac Gym 的 **Go2W 轮腿机器人 locomotion 强化学习项目**，该项目的IsaacLab 版本，请参考[LocoLeggedWheel](https://github.com/zhaozijie2022/LocoLeggedWheel)。
